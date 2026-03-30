@@ -1,0 +1,179 @@
+Report: /home/hanguyen/pathfinder_project/output/report_20260330_112318.txt
+Found 4 datasets: ['ashpile', 'gravel', 'paved', 'unpaved']
+
+=================================================================
+  [ASHPILE]  hdfs://localhost:9000/pathfinder/data/ashpile
+=================================================================
+  IMU rows: 76,230  |  cols: 23
+  Acc cols: x=x19, y=y20, z=z21 | Gyro: x14,y15,z16
+
+  [A] IMU Statistics
+  Acc Z : mean=-9.7332, std=2.0058, skew=0.353, kurt=27.79
+  Acc Z : IQR=0.8911, P5=-12.844, P95=-6.566
+  Gyro  : gx_std=0.09495, gy_std=0.14914, gz_std=0.08466
+
+  Terrain distribution:
++-------------+-----+
+|terrain_class|count|
++-------------+-----+
+|         FLAT|47007|
+|  LIGHT_ROUGH|12773|
+|    MOD_ROUGH|12426|
+|  HARD_IMPACT| 4024|
++-------------+-----+
+
+
+  Anomaly: 2,996/76,230 = 3.93%  |  35 clusters
+
+  [D] Encoder Motors
+  LEFT: 9,328  |  mean=-133676.1  |  std=30662.5
+  RIGHT: 9,326  |  mean=135253.0  |  std=26625.4
+
+  [E] Tracking Error: mean=0.0339, std=0.1219, max=0.545 m/s  (22 pairs)
+
+  [G] Joy moving: 98.9%  (col=x2)
+
+  Plotting ashpile...
+  OK Charts -> /home/hanguyen/pathfinder_project/output/ashpile/
+
+=================================================================
+  [GRAVEL]  hdfs://localhost:9000/pathfinder/data/gravel
+=================================================================
+  IMU rows: 35,064  |  cols: 23
+  Acc cols: x=x19, y=y20, z=z21 | Gyro: x14,y15,z16
+
+  [A] IMU Statistics
+  Acc Z : mean=-9.8207, std=3.8650, skew=-0.828, kurt=18.19
+  Acc Z : IQR=2.2097, P5=-15.785, P95=-3.941
+  Gyro  : gx_std=0.09498, gy_std=0.14240, gz_std=0.09797
+
+  Terrain distribution:
++-------------+-----+
+|terrain_class|count|
++-------------+-----+
+|         FLAT|21111|
+|  LIGHT_ROUGH| 6576|
+|    MOD_ROUGH| 5557|
+|  HARD_IMPACT| 1820|
++-------------+-----+
+
+
+  Anomaly: 1,480/35,064 = 4.22%  |  8 clusters
+
+  [D] Encoder Motors
+  LEFT: 4,660  |  mean=-121290.8  |  std=21963.0
+  RIGHT: 4,665  |  mean=121583.3  |  std=22745.3
+
+  [E] Tracking Error: mean=0.2823, std=0.4506, max=1.000 m/s  (266 pairs)
+
+  [F] Odometry: 1,403 rows  |  pos_x=x11, pos_y=y12
+  Odometry span: 58.48 m (diagonal)
+
+  [G] Joy: velocity column not found
+
+  [H] IMU2 (non-Adis): acc_z_std=3.8647
+
+  Plotting gravel...
+  OK Charts -> /home/hanguyen/pathfinder_project/output/gravel/
+
+=================================================================
+  [PAVED]  hdfs://localhost:9000/pathfinder/data/paved
+=================================================================
+  IMU rows: 133,832  |  cols: 23
+  Acc cols: x=x19, y=y20, z=z21 | Gyro: x14,y15,z16
+
+  [A] IMU Statistics
+  Acc Z : mean=-9.8011, std=1.3626, skew=0.028, kurt=2.09
+  Acc Z : IQR=1.4299, P5=-12.080, P95=-7.506
+  Gyro  : gx_std=0.02787, gy_std=0.03596, gz_std=0.07024
+
+  Terrain distribution:
++-------------+-----+
+|terrain_class|count|
++-------------+-----+
+|         FLAT|65169|
+|  LIGHT_ROUGH|31117|
+|    MOD_ROUGH|29993|
+|  HARD_IMPACT| 7553|
++-------------+-----+
+
+
+  Anomaly: 3,457/133,832 = 2.58%  |  78 clusters
+
+  [D] Encoder Motors
+  LEFT: 20,674  |  mean=-147276.2  |  std=42274.4
+  RIGHT: 20,932  |  mean=147927.1  |  std=34944.6
+
+  [E] Tracking Error: mean=0.0362, std=0.1254, max=0.550 m/s  (66 pairs)
+
+  [G] Joy moving: 98.4%  (col=x2)
+
+  Plotting paved...
+  OK Charts -> /home/hanguyen/pathfinder_project/output/paved/
+
+=================================================================
+  [UNPAVED]  hdfs://localhost:9000/pathfinder/data/unpaved
+=================================================================
+  IMU rows: 38,834  |  cols: 23
+  Acc cols: x=x19, y=y20, z=z21 | Gyro: x14,y15,z16
+
+  [A] IMU Statistics
+  Acc Z : mean=-9.7945, std=1.5187, skew=-0.496, kurt=16.24
+  Acc Z : IQR=0.7582, P5=-12.263, P95=-7.403
+  Gyro  : gx_std=0.05957, gy_std=0.09025, gz_std=0.04889
+
+  Terrain distribution:
++-------------+-----+
+|terrain_class|count|
++-------------+-----+
+|         FLAT|23513|
+|  LIGHT_ROUGH| 6651|
+|    MOD_ROUGH| 6480|
+|  HARD_IMPACT| 2190|
++-------------+-----+
+
+
+  Anomaly: 1,433/38,834 = 3.69%  |  12 clusters
+
+  [D] Encoder Motors
+  LEFT: 4,809  |  mean=-119903.0  |  std=16500.0
+  RIGHT: 4,821  |  mean=119213.0  |  std=17995.8
+
+  [E] Tracking Error: mean=0.1659, std=0.3714, max=1.000 m/s  (232 pairs)
+
+  [F] Odometry: 1,553 rows  |  pos_x=x11, pos_y=y12
+  Odometry span: 57.69 m (diagonal)
+
+  [G] Joy: velocity column not found
+
+  [H] IMU2 (non-Adis): acc_z_std=1.5187
+
+  Plotting unpaved...
+  OK Charts -> /home/hanguyen/pathfinder_project/output/unpaved/
+
+=================================================================
+  CROSS-TERRAIN COMPARISON
+=================================================================
+          n_imu  acc_z_std  anomaly_pct  flat_pct  hard_impact_pct  motor_l_mean  track_err_max
+id                                                                                             
+ashpile   76230     2.0058         3.93      61.7              5.3      133676.1          0.545
+gravel    35064     3.8650         4.22      60.2              5.2      121290.8          1.000
+paved    133832     1.3626         2.58      48.7              5.6      147276.2          0.550
+unpaved   38834     1.5187         3.69      60.5              5.6      119903.0          1.000
+  OK cmp1_roughness
+  OK cmp2_terrain_dist
+  OK cmp3_anomaly
+  OK cmp4_tracking_error
+  OK cmp5_motor_speed
+  OK cmp6_gyro_heatmap
+  OK cmp7_radar
+  OK cmp8_dataset_size
+  Saved terrain_comparison.csv -> LOCAL + HDFS
+
+=================================================================
+  DONE! 4 datasets analyzed
+  Per-terrain : /home/hanguyen/pathfinder_project/output/<terrain>/chart*.png
+  Comparison  : /home/hanguyen/pathfinder_project/output/cmp*.png  (8 charts)
+  CSV summary : /home/hanguyen/pathfinder_project/output/terrain_comparison.csv
+  Report log  : /home/hanguyen/pathfinder_project/output/report_20260330_112318.txt
+=================================================================

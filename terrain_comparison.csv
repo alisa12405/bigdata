@@ -1,0 +1,5 @@
+id,n_imu,duration_s,acc_z_mean,acc_z_std,acc_z_iqr,acc_z_skew,acc_z_kurt,gyro_x_std,gyro_y_std,gyro_z_std,anomaly_pct,anom_clusters,flat_pct,light_rough_pct,mod_rough_pct,hard_impact_pct,motor_l_mean,motor_r_mean,motor_l_std,n_moving_samples,track_err_mean,track_err_max,track_err_std,joy_moving_pct,has_odometry,has_imu2,imu2_acc_z_std,odom_span_m
+ashpile,76230,304.9,-9.7332,2.0058,0.8911,0.3533,27.79,0.09495,0.14914,0.08466,3.93,35,61.7,16.8,16.3,5.3,133676.1,135253.0,30662.5,18654,0.0339,0.545,0.1219,98.9,False,False,0.0,0.0
+gravel,35064,140.3,-9.8207,3.865,2.2097,-0.8281,18.19,0.09498,0.1424,0.09797,4.22,8,60.2,18.8,15.8,5.2,121290.8,121583.3,21963.0,9325,0.2823,1.0,0.4506,0.0,True,True,3.8647,58.48
+paved,133832,535.3,-9.8011,1.3626,1.4299,0.0282,2.09,0.02787,0.03596,0.07024,2.58,78,48.7,23.3,22.4,5.6,147276.2,147927.1,42274.4,41606,0.0362,0.55,0.1254,98.4,False,False,0.0,0.0
+unpaved,38834,155.3,-9.7945,1.5187,0.7582,-0.4964,16.24,0.05957,0.09025,0.04889,3.69,12,60.5,17.1,16.7,5.6,119903.0,119213.0,16500.0,9630,0.1659,1.0,0.3714,0.0,True,True,1.5187,57.69
